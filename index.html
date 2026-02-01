@@ -2,94 +2,110 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>Be My Valentine 💖</title>
+<title>Amaan ❤️ Aasheba</title>
+
 <style>
-    body {
-        margin: 0;
-        height: 100vh;
-        font-family: 'Comic Sans MS', cursive;
-        background: linear-gradient(135deg, #ff9a9e, #fad0c4);
-        display: flex;
-        justify-content: center;
-        align-items: center;
-        overflow: hidden;
-    }
+body {
+    margin: 0;
+    height: 100vh;
+    font-family: 'Comic Sans MS', cursive;
+    background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
 
-    .card {
-        background: white;
-        padding: 30px;
-        border-radius: 20px;
-        text-align: center;
-        box-shadow: 0 20px 40px rgba(0,0,0,0.2);
-        width: 90%;
-        max-width: 350px;
-    }
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+    width: 90%;
+    max-width: 360px;
+}
 
-    h1 {
-        color: #ff4d6d;
-    }
+h1 {
+    color: #ff4d6d;
+}
 
-    p {
-        font-size: 18px;
-    }
+p {
+    font-size: 17px;
+}
 
-    .buttons {
-        margin-top: 20px;
-    }
+img {
+    width: 150px;
+    margin: 15px 0;
+}
 
-    button {
-        padding: 10px 25px;
-        font-size: 18px;
-        border: none;
-        border-radius: 25px;
-        cursor: pointer;
-        margin: 10px;
-        transition: 0.3s;
-    }
+.buttons {
+    margin-top: 20px;
+}
 
-    #yesBtn {
-        background: #ff4d6d;
-        color: white;
-    }
+button {
+    padding: 10px 25px;
+    font-size: 18px;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    margin: 10px;
+    transition: 0.3s;
+}
 
-    #noBtn {
-        background: #ccc;
-        position: absolute;
-    }
+#yesBtn {
+    background: #ff4d6d;
+    color: white;
+}
 
-    .hearts {
-        position: fixed;
-        top: 0;
-        left: 0;
-        width: 100%;
-        height: 100%;
-        pointer-events: none;
-    }
+#noBtn {
+    background: #ccc;
+    position: absolute;
+}
 
-    .heart {
-        position: absolute;
-        font-size: 24px;
-        animation: float 4s linear infinite;
-        color: #ff4d6d;
-    }
+.hearts {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+}
 
-    @keyframes float {
-        from {
-            transform: translateY(100vh) scale(1);
-            opacity: 1;
-        }
-        to {
-            transform: translateY(-10vh) scale(1.5);
-            opacity: 0;
-        }
+.heart {
+    position: absolute;
+    font-size: 24px;
+    animation: float 4s linear infinite;
+    color: #ff4d6d;
+}
+
+@keyframes float {
+    from {
+        transform: translateY(100vh) scale(1);
+        opacity: 1;
     }
+    to {
+        transform: translateY(-10vh) scale(1.5);
+        opacity: 0;
+    }
+}
 </style>
 </head>
+
 <body>
 
 <div class="card" id="card">
-    <h1>💖 Hey My Love 💖</h1>
-    <p>Will you be my Valentine? 🌹</p>
+    <h1>Hey Doraemon 💙</h1>
+    <img src="https://i.imgur.com/0XKzn9K.png" alt="Cute Doraemon">
+    <p>
+        Aasheba, you know I jokingly call you Doraemon 😄  
+        but you’re actually the cutest part of my life 💕
+    </p>
+    <p>
+        Will you be my Valentine? 🌹  
+        <br><strong>— Amaan</strong>
+    </p>
+
     <div class="buttons">
         <button id="yesBtn">Yes 😍</button>
         <button id="noBtn">No 🙄</button>
@@ -99,39 +115,45 @@
 <div class="hearts" id="hearts"></div>
 
 <script>
-    const noBtn = document.getElementById("noBtn");
-    const yesBtn = document.getElementById("yesBtn");
-    const card = document.getElementById("card");
-    const heartsContainer = document.getElementById("hearts");
+const noBtn = document.getElementById("noBtn");
+const yesBtn = document.getElementById("yesBtn");
+const card = document.getElementById("card");
+const heartsContainer = document.getElementById("hearts");
 
-    noBtn.addEventListener("mouseover", () => {
-        const x = Math.random() * (window.innerWidth - 100);
-        const y = Math.random() * (window.innerHeight - 100);
-        noBtn.style.left = x + "px";
-        noBtn.style.top = y + "px";
-    });
+noBtn.addEventListener("mouseover", () => {
+    const x = Math.random() * (window.innerWidth - 100);
+    const y = Math.random() * (window.innerHeight - 100);
+    noBtn.style.left = x + "px";
+    noBtn.style.top = y + "px";
+});
 
-    yesBtn.addEventListener("click", () => {
-        card.innerHTML = `
-            <h1>🥰 YAYYYYY! 🥰</h1>
-            <p>You just made me the happiest person ever 💕</p>
-            <p>Happy Valentine’s Day, my love 💖</p>
-        `;
-        createHearts();
-    });
+yesBtn.addEventListener("click", () => {
+    card.innerHTML = `
+        <h1>🥰 She Said YES! 🥰</h1>
+        <img src="https://i.imgur.com/0XKzn9K.png">
+        <p>
+            Amaan ❤️ Aasheba  
+            <br>Forever Valentine 💕
+        </p>
+        <p>
+            My Doraemon chose me 😭💙  
+            Best day ever.
+        </p>
+    `;
+    createHearts();
+});
 
-    function createHearts() {
-        for (let i = 0; i < 40; i++) {
-            const heart = document.createElement("div");
-            heart.className = "heart";
-            heart.innerHTML = "❤️";
-            heart.style.left = Math.random() * 100 + "vw";
-            heart.style.animationDuration = (Math.random() * 2 + 3) + "s";
-            heartsContainer.appendChild(heart);
-
-            setTimeout(() => heart.remove(), 5000);
-        }
+function createHearts() {
+    for (let i = 0; i < 40; i++) {
+        const heart = document.createElement("div");
+        heart.className = "heart";
+        heart.innerHTML = "❤️";
+        heart.style.left = Math.random() * 100 + "vw";
+        heart.style.animationDuration = (Math.random() * 2 + 3) + "s";
+        heartsContainer.appendChild(heart);
+        setTimeout(() => heart.remove(), 5000);
     }
+}
 </script>
 
 </body>
