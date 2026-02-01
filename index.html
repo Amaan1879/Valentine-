@@ -31,7 +31,8 @@ h1 {
 }
 
 p {
-    font-size: 17px;
+    font-size: 16px;
+    line-height: 1.4;
 }
 
 img {
@@ -96,14 +97,18 @@ button {
 
 <div class="card" id="card">
     <h1>Hey Doraemon 💙</h1>
-    <img src="https://i.imgur.com/0XKzn9K.png" alt="Cute Doraemon">
+
+    <!-- Stable Doraemon Image -->
+    <img src="https://upload.wikimedia.org/wikipedia/en/b/bd/Doraemon_character.png" alt="Doraemon">
+
     <p>
-        Aasheba, you know I jokingly call you Doraemon 😄  
+        Aasheba, you know I jokingly call you Doraemon 😄<br>
         but you’re actually the cutest part of my life 💕
     </p>
+
     <p>
-        Will you be my Valentine? 🌹  
-        <br><strong>— Amaan</strong>
+        Will you be my Valentine? 🌹<br>
+        <strong>— Amaan</strong>
     </p>
 
     <div class="buttons">
@@ -130,13 +135,16 @@ noBtn.addEventListener("mouseover", () => {
 yesBtn.addEventListener("click", () => {
     card.innerHTML = `
         <h1>🥰 She Said YES! 🥰</h1>
-        <img src="https://i.imgur.com/0XKzn9K.png">
+
+        <img src="https://upload.wikimedia.org/wikipedia/en/b/bd/Doraemon_character.png" alt="Doraemon">
+
         <p>
-            Amaan ❤️ Aasheba  
-            <br>Forever Valentine 💕
+            <strong>Amaan ❤️ Aasheba</strong><br>
+            Forever Valentine 💕
         </p>
+
         <p>
-            My Doraemon chose me 😭💙  
+            My Doraemon chose me 😭💙<br>
             Best day ever.
         </p>
     `;
